@@ -38,4 +38,11 @@ python test_validators.py         -> 16 of 16 tests pass
 
 ## Members and contributions
 
-Gaelle Makdissi (202301219) and Carlo Efrem (202400150) worked together on every lab.
+| Member | Student ID | Contribution |
+|---|---|---|
+| Gaelle Makdissi | 202301219 | 50% – worked on every lab together in class |
+| Carlo Efrem | 202400150 | 50% – worked on every lab together in class |
+
+We split the work equally: both members wrote, tested and debugged the code of
+Labs 04 to 08 together during the lab sessions, and prepared the reports and
+the deployment together.
