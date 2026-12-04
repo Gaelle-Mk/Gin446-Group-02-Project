@@ -3,7 +3,7 @@
 One Flask app that publishes every lab on a single Render address.
 
 - GitHub: https://github.com/YOUR-USERNAME/gin446-group-NN-project
-- Render: https://YOUR-SITE.onrender.com
+- Render: https://gin446-group-02-project-edxy.onrender.com
 
 | Lab | Live URL | Files |
 |---|---|---|
