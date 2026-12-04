@@ -1,0 +1,16 @@
+{% extends "layout.html" %}
+{% block title %}GIN446 – Labs of Gaelle and Carlo{% endblock %}
+{% block content %}
+<h1>GIN446 Web Programming – our labs</h1>
+<p class="lead">Gaelle Makdissi (202301219) · Carlo Efrem (202400150). Every lab is published on this one Render address.</p>
+<div class="cards">
+  {% for lab in labs %}
+    {% if lab.ready %}
+      <a class="card" href="{{ url_for('open_lab', lab=lab.folder) }}"><h2>{{ lab.title }}</h2><p>/{{ lab.folder }}/</p></a>
+    {% else %}
+      <div class="card"><h2>{{ lab.title }}</h2><p class="todo">Files not uploaded yet.</p></div>
+    {% endif %}
+  {% endfor %}
+  <a class="card" href="{{ url_for('lab08_home') }}"><h2>Lab 08 – Server-side validation (Flask)</h2><p>/lab08/</p></a>
+</div>
+{% endblock %}
